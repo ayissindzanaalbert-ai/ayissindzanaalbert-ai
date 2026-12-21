@@ -1,16 +1,29 @@
-## Hi there 👋
+# Albert Ayissi Ndzana
 
-<!--
-**ayissindzanaalbert-ai/ayissindzanaalbert-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Developer · DevOps (Kubernetes, GitOps)** · Gatineau–Ottawa · Bilingual EN/FR
 
-Here are some ideas to get you started:
+🇫🇷 Développeur Java et DevOps, bilingue, basé à Gatineau.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer engineer with 20+ years in IT, networks and telecom for an oil pipeline operator (COTCO, Cameroon–Chad), now focused on building and running cloud-native applications.
+
+## 🚧 What I'm building right now
+
+- **GitOps platform on Kubernetes** (in progress): self-hosted cluster with ingress, monitoring, secrets management and automated updates.
+- **Java / Spring Boot API** (in progress): tested, containerized, deployed through the same GitOps pipeline.
+- **Portfolio website** (coming soon)
+
+## 🛠️ Tech stack
+
+- **Languages:** Java, JavaScript, SQL, C/C++, VBA
+- **Backend:** Spring Boot, REST APIs, MySQL
+- **DevOps:** Kubernetes, Docker, GitOps, GitHub Actions, Maven/Gradle
+- **Infra & networks:** Linux (CentOS), TCP/IP, Cisco routing/switching, fiber & microwave links
+
+## 📈 Background
+
+- **24 years at COTCO:** IT lead, telecom supervisor (team of 12, ~1,000 km fiber network), pipeline volume accounting with custom Excel/VBA tooling
+- **Freelance:** Java/MySQL back-end and Android/iOS apps for money-transfer kiosks
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/albert-ayissi-ndzana-a794a042a)
