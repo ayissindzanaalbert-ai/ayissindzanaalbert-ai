@@ -4,7 +4,7 @@
 
 🇫🇷 Développeur Java et DevOps, bilingue, basé à Gatineau.
 
-Computer engineer with 20+ years in IT, networks and telecom for an oil pipeline operator (COTCO, Cameroon–Chad), now focused on building and running cloud-native applications.
+Computer engineering graduate with 20+ years in IT, networks and telecom for an oil pipeline operator (COTCO, Cameroon–Chad), now focused on building and running cloud-native applications.
 
 ## ⭐ Featured projects
 
